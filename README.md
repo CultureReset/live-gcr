@@ -14,3 +14,7 @@ Superseded by [`Admin-dashboard-main`](https://github.com/CultureReset/Admin-das
 npm install
 npm run dev     # needs Supabase and provider keys in .env
 ```
+
+## Secrets and environment
+
+`gcr-db.js` now reads `SUPABASE_SERVICE_ROLE_KEY` from the environment instead of a key written into the file (Nov 17). Removing a value from the latest commit does not remove it from git history, so any key that was committed earlier should be treated as exposed until it is rotated.
